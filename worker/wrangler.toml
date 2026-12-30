@@ -1,0 +1,10 @@
+name = "arduino-gemini-proxy"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+# Đặt thành domain Cloudflare Pages của bạn để khóa CORS hoặc để "*" khi thử nghiệm
+ALLOWED_ORIGIN = "*"
+
+# Lưu ý: KHÔNG điền GEMINI_API_KEY vào file này!
+# Chạy lệnh: npx wrangler secret put GEMINI_API_KEY

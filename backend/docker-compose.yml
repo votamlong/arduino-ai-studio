@@ -1,0 +1,11 @@
+services:
+  arduino-compiler:
+    build: .
+    container_name: arduino-avr-compiler
+    ports:
+      - "3001:3001"
+    environment:
+      - PORT=3001
+      - ALLOWED_ORIGIN=*
+    restart: unless-stopped
+    mem_limit: 512m

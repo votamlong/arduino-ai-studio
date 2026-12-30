@@ -1,0 +1,23 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependencies
+node_modules
+*/node_modules
+
+# Build output
+dist
+*/dist
+.tmp
+
+# Env & Wrangler
+.env
+.env.*
+.wrangler
+.dev.vars
+
+# OS
+.DS_Store
+Thumbs.db

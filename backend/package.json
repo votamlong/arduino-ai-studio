@@ -1,0 +1,14 @@
+{
+  "name": "arduino-ai-studio-backend",
+  "version": "1.0.0",
+  "description": "Backend Node.js/Express + Docker arduino-cli (arduino:avr) bien dich sketch Arduino cho Arduino AI Studio - Thay Vo Tam Long",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
